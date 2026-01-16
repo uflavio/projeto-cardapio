@@ -187,7 +187,7 @@ checkoutBtn.addEventListener("click", function(){
     }).join("")
     
     const message = encodeURIComponent(cartItems)
-    const phone = "18998267069"
+    const phone = "18996727815"
     window.open(`https://wa.me/${phone}?text=${message} Endereço: ${addressInput.value}`, "_blank")
 
     cart = []
